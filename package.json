@@ -1,6 +1,6 @@
 {
   "name": "@calibrate-day/circadian-math",
-  "version": "1.0.0",
+  "version": "1.2.2",
   "description": "Zero-dependency circadian rhythm, NOAA solar position, caffeine exponential decay, therapy lamp inverse-square lux, and Roenneberg MCTQ social jetlag equations.",
   "type": "module",
   "main": "./dist/index.js",
@@ -15,6 +15,7 @@
   "files": [
     "dist",
     "src",
+    "bin",
     "README.md",
     "LICENSE"
   ],
@@ -49,5 +50,8 @@
   "engines": {
     "node": ">=18.0.0"
   },
-  "sideEffects": false
+  "sideEffects": false,
+  "bin": {
+    "circadian-math-mcp": "./bin/mcp-server.mjs"
+  }
 }
