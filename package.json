@@ -1,0 +1,53 @@
+{
+  "name": "@calibrate-day/circadian-math",
+  "version": "1.0.0",
+  "description": "Zero-dependency circadian rhythm, NOAA solar position, caffeine exponential decay, therapy lamp inverse-square lux, and Roenneberg MCTQ social jetlag equations.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "circadian",
+    "sleep",
+    "noaa",
+    "sunrise",
+    "sunset",
+    "caffeine",
+    "mcp",
+    "chronobiology",
+    "social-jetlag",
+    "mctq",
+    "light-therapy",
+    "melanopic"
+  ],
+  "author": "Calibrate <https://calibrate.day>",
+  "license": "MIT",
+  "homepage": "https://calibrate.day",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SalmaanRauf/circadian-math.git"
+  },
+  "bugs": {
+    "url": "https://github.com/SalmaanRauf/circadian-math/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "sideEffects": false
+}

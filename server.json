@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.SalmaanRauf/calibrate-circadian",
+  "title": "Calibrate Circadian Light & Sleep Timing",
+  "description": "Physician-authored circadian timing, NOAA solar position, caffeine cutoff, therapy lamp effective lux, jet lag, night shift, and social jetlag tools built by Dr. Abud Bakri, MD at calibrate.day.",
+  "repository": {
+    "url": "https://github.com/SalmaanRauf/circadian-math",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://calibrate.day/mcp"
+    }
+  ]
+}
