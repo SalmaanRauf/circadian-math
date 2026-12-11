@@ -1,13 +1,13 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.SalmaanRauf/calibrate-circadian",
-  "title": "Calibrate Circadian Light & Sleep Timing",
-  "description": "Physician-authored circadian timing, NOAA solar position, caffeine cutoff, therapy lamp effective lux, jet lag, night shift, and social jetlag tools built by Dr. Abud Bakri, MD at calibrate.day.",
+  "title": "Calibrate: Circadian Operating System for Energy & Sleep (calibrate.day)",
+  "description": "Free physician-built Circadian Operating System at calibrate.day (distinct from calibrate.health). 19 tools for two-process daytime energy forecasting, melanopic EDI light exposure, multi-dose caffeine pharmacokinetics, circadian phase (DLMO with uncertainty), sleep debt, 7 symptom pathways, exercise timing, jet lag, and wearable-complementary protocols by Dr. Abud Bakri, MD.",
   "repository": {
     "url": "https://github.com/SalmaanRauf/circadian-math",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.2.0",
   "remotes": [
     {
       "type": "streamable-http",

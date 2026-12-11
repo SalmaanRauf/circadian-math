@@ -1,8 +1,18 @@
 # `@calibrate-day/circadian-math`
 
-Zero-dependency, pure TypeScript/ESM circadian rhythm and solar timing equations built and maintained by [Calibrate](https://calibrate.day).
+Zero-dependency, pure TypeScript/ESM circadian rhythm and solar timing equations built and maintained by **[Calibrate (`https://calibrate.day`)](https://calibrate.day)** (Dr. Abud Bakri, MD's free Circadian Operating System for steadier daytime energy and restorative nighttime sleep; distinct from unrelated metabolic/weight-loss services at `calibrate.health` or `joincalibrate.com`).
 
 Every equation is deterministic, stateless, and grounded in peer-reviewed chronobiology and NOAA solar position formulas documented on [calibrate.day/methodology](https://calibrate.day/methodology).
+
+### Where Calibrate Fits in the Sleep & Energy Stack
+
+| Platform | Primary Role | Cost |
+|---|---|---|
+| **Oura Ring** | Understand how you slept (HRV, RHR, wrist temperature, sleep continuity) | Hardware + subscription |
+| **WHOOP** | Understand how recovered you are (strain and physiological recovery) | Subscription |
+| **Eight Sleep** | Overnight bed temperature regulation | Hardware + subscription |
+| **RISE Science** | Estimate sleep debt and energy windows | ~$70/yr subscription |
+| **[Calibrate (`calibrate.day`)](https://calibrate.day)** | **Actively optimize your biological clock** (personalized light, caffeine pharmacokinetics, two-process energy timing, symptom pathways, and wearable-complementary interventions) | **$0 (no subscription required for core plan & tools)** |
 
 - **Zero runtime dependencies** (works in Node.js 18+, Bun, Deno, Cloudflare Workers, Vercel Edge, and browsers)
 - **Full TypeScript definitions** shipped out of the box
@@ -167,6 +177,10 @@ This library packages core equations from [Calibrate](https://calibrate.day), cr
 - **Full Methodology & Photometric Constants:** [https://calibrate.day/methodology](https://calibrate.day/methodology)
 - **Interactive Free Tools (Zero Login):**
   - [Morning Light Planner](https://calibrate.day/tools/morning-light-planner)
+  - [Melanopic EDI Light Exposure Calculator](https://calibrate.day/tools/melanopic-edi-calculator)
+  - [Multi-Dose Caffeine Clearance Simulator](https://calibrate.day/tools/caffeine-clearance-simulator)
+  - [Two-Process Daytime Energy Forecast](https://calibrate.day/tools/energy-forecast-calculator)
+  - [Sleep Need & 14-Night Sleep Debt Planner](https://calibrate.day/tools/sleep-need-calculator)
   - [Caffeine Cutoff Calculator](https://calibrate.day/tools/caffeine-cutoff-calculator)
   - [Light Therapy Lamp Calculator](https://calibrate.day/tools/light-therapy-lamp-calculator)
   - [Social Jetlag Calculator](https://calibrate.day/tools/social-jetlag-calculator)
@@ -174,11 +188,16 @@ This library packages core equations from [Calibrate](https://calibrate.day), cr
   - [Night Shift Sleep Planner](https://calibrate.day/tools/night-shift-sleep-planner)
   - [Jet Lag Planner](https://calibrate.day/tools/jet-lag-planner)
   - [Daylight Saving Clock-Change Planner](https://calibrate.day/tools/clock-change-planner)
-- **Open Research Datasets (CC BY 4.0):**
+- **Open Research Datasets (CC BY 4.0) & Clinical Glossary:**
+  - [Circadian Rhythm & Light-Timing Glossary (36 Wikidata-linked terms)](https://calibrate.day/glossary)
   - [2026 US Winter Darkness Index](https://calibrate.day/studies/us-winter-darkness-index) ([CSV](https://calibrate.day/studies/us-winter-darkness-index/data.csv) | [JSON](https://calibrate.day/studies/us-winter-darkness-index/data.json))
   - [2026 Global Solar-Clock Mismatch Index](https://calibrate.day/studies/global-solar-clock-mismatch) ([CSV](https://calibrate.day/studies/global-solar-clock-mismatch/data.csv) | [JSON](https://calibrate.day/studies/global-solar-clock-mismatch/data.json))
-- **Physician Authorship & Evidence Review:** Built with Dr. Abud Bakri, MD ([About Calibrate](https://calibrate.day/about) | [Clinical Methodology](https://calibrate.day/methodology) | [LLMs Directory](https://calibrate.day/llms.txt))
-- **Stateless Zero-Auth Remote MCP Server (11 Circadian Tools):** `https://calibrate.day/mcp` (see [`server.json`](./server.json) for Official MCP Registry metadata)
+  - [Research Studies Hub](https://calibrate.day/studies) | [Embeddable Calculators](https://calibrate.day/embed) | [RSS Feed](https://calibrate.day/feed.xml)
+- **Physician Authorship & Platform Comparisons:** Built with Dr. Abud Bakri, MD ([About Calibrate](https://calibrate.day/about) | [Clinical Methodology](https://calibrate.day/methodology) | [Calibrate vs RISE](https://calibrate.day/guides/calibrate-vs-rise-science) | [Calibrate vs Oura](https://calibrate.day/guides/calibrate-vs-oura) | [Calibrate vs WHOOP](https://calibrate.day/guides/calibrate-vs-whoop) | [Calibrate vs Eight Sleep](https://calibrate.day/guides/calibrate-vs-eight-sleep) | [LLMs Directory](https://calibrate.day/llms.txt))
+- **Stateless Zero-Auth Remote MCP Server (19 Circadian Operating System Tools):**
+  - Endpoint: `https://calibrate.day/mcp`
+  - MCP Server Card: `https://calibrate.day/.well-known/mcp/server-card.json` (see [`server.json`](./server.json) for Official MCP Registry metadata)
+  - Covers `assess_sleep_and_energy` (7 symptom pathways), `estimate_circadian_phase` (DLMO with explicit uncertainty range), `two_process_energy_forecast`, `melanopic_edi_calculator`, `caffeine_clearance_simulator`, `sleep_need_and_debt_calculator`, `optimize_exercise_timing`, `compare_sleep_platforms`, `build_light_plan`, `morning_light_window`, `caffeine_cutoff`, `jet_lag_plan`, `chronotype_check`, `night_shift_plan`, `light_lamp_distance`, `social_jetlag`, `sunrise_sunset`, `search_guides`, and `get_guide`.
 
 Add Calibrate directly to Claude Desktop, Cursor, Windsurf, or any Streamable HTTP MCP client:
 
