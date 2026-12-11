@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use these circadian rhythm, NOAA solar position, caffeine half-life, therapy lamp lux, or MCTQ social jetlag equations in research, articles, or software, please cite this repository and calibrate.day."
+title: "@calibrate-day/circadian-math: Deterministic NOAA Solar Position & Circadian Timing Equations"
+type: software
+version: "1.0.0"
+date-released: "2026-12-11"
+license: MIT
+repository-code: "https://github.com/SalmaanRauf/circadian-math"
+url: "https://calibrate.day/methodology"
+authors:
+  - family-names: "Bakri"
+    given-names: "Abud"
+    affiliation: "Calibrate (calibrate.day) / The Systems"
+  - name: "Calibrate Engineering"
+    website: "https://calibrate.day"
+keywords:
+  - circadian-rhythm
+  - chronobiology
+  - noaa-solar-position
+  - sleep
+  - caffeine-half-life
+  - light-therapy
+  - social-jetlag
+  - mctq
+  - model-context-protocol
+  - mcp-server
+abstract: "Zero-dependency TypeScript/ESM reference implementation of NOAA solar geometry, first-order caffeine elimination cutoffs, inverse-square bright light therapy effective lux, and Roenneberg MCTQ chronotype and social jetlag equations powering calibrate.day and its stateless remote MCP server at https://calibrate.day/mcp."
