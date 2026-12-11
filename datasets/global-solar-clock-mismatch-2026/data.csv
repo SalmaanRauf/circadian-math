@@ -1,0 +1,101 @@
+rank,city,country_code,country,population,latitude,longitude,iana_timezone,annual_mean_solar_noon,annual_mean_offset_minutes,peak_solar_noon,peak_offset_minutes,june_solstice_solar_noon,june_solstice_offset_minutes,dec_solstice_solar_noon,dec_solstice_offset_minutes,observes_clock_shift,calibrate_light_url
+1,Sevilla,ES,Spain,686741,37.3828,-5.9732,Europe/Madrid,1:59 PM,119,2:30 PM,150,2:26 PM,146,1:22 PM,82,true,https://calibrate.day/light/sevilla-es
+2,Lhasa,CN,China,867900,29.65,91.1,Asia/Shanghai,1:56 PM,116,2:10 PM,130,1:57 PM,117,1:54 PM,114,false,https://calibrate.day/light/lhasa-cn
+3,Málaga,ES,Spain,592346,36.7202,-4.4203,Europe/Madrid,1:53 PM,113,2:24 PM,144,2:19 PM,139,1:16 PM,76,true,https://calibrate.day/light/malaga-es
+4,Madrid,ES,Spain,3255944,40.4165,-3.7026,Europe/Madrid,1:50 PM,110,2:21 PM,141,2:17 PM,137,1:13 PM,73,true,https://calibrate.day/light/madrid-es
+5,Zaragoza,ES,Spain,686986,41.6561,-0.8773,Europe/Madrid,1:39 PM,99,2:10 PM,130,2:05 PM,125,1:02 PM,62,true,https://calibrate.day/light/zaragoza-es
+6,Valencia,ES,Spain,824340,39.4739,-0.3797,Europe/Madrid,1:37 PM,97,2:08 PM,128,2:03 PM,123,1:00 PM,60,true,https://calibrate.day/light/valencia-es
+7,Novosibirsk,RU,Russia,1612833,55.0226,82.9317,Asia/Novosibirsk,1:28 PM,88,1:42 PM,102,1:30 PM,90,1:26 PM,86,false,https://calibrate.day/light/novosibirsk-ru
+8,Barcelona,ES,Spain,1686208,41.3888,2.159,Europe/Madrid,1:26 PM,86,1:58 PM,118,1:53 PM,113,12:49 PM,49,true,https://calibrate.day/light/barcelona-es
+9,Paris,FR,France,2138551,48.8534,2.3488,Europe/Paris,1:26 PM,86,1:57 PM,117,1:52 PM,112,12:49 PM,49,true,https://calibrate.day/light/paris-fr
+10,Barnaul,RU,Russia,632372,53.362,83.7279,Asia/Barnaul,1:25 PM,85,1:39 PM,99,1:27 PM,87,1:23 PM,83,false,https://calibrate.day/light/barnaul-ru
+11,Calgary,CA,Canada,1306784,51.0501,-114.0853,America/Edmonton,1:24 PM,84,1:45 PM,105,1:38 PM,98,1:35 PM,95,true,https://calibrate.day/light/calgary-ca
+12,Baoshan,CN,China,935618,25.1163,99.1637,Asia/Shanghai,1:23 PM,83,1:37 PM,97,1:25 PM,85,1:21 PM,81,false,https://calibrate.day/light/baoshan-cn-1281673
+13,Indianapolis,US,United States,887642,39.7684,-86.158,America/Indiana/Indianapolis,1:22 PM,82,1:53 PM,113,1:46 PM,106,12:43 PM,43,true,https://calibrate.day/light/indianapolis-us
+14,Edmonton,CA,Canada,1010899,53.5501,-113.4687,America/Edmonton,1:21 PM,81,1:43 PM,103,1:36 PM,96,1:32 PM,92,true,https://calibrate.day/light/edmonton-ca
+15,Louisville,US,United States,624444,38.2542,-85.7594,America/Kentucky/Louisville,1:21 PM,81,1:52 PM,112,1:45 PM,105,12:41 PM,41,true,https://calibrate.day/light/louisville-us
+16,Santiago,CL,Chile,4837295,-33.4569,-70.6483,America/Santiago,1:18 PM,78,1:57 PM,117,12:44 PM,44,1:41 PM,101,true,https://calibrate.day/light/santiago-cl
+17,Brussels,BE,Belgium,1019022,50.8505,4.3488,Europe/Brussels,1:18 PM,78,1:49 PM,109,1:44 PM,104,12:41 PM,41,true,https://calibrate.day/light/brussels-be
+18,Rotterdam,NL,Netherlands,868135,51.9225,4.4792,Europe/Amsterdam,1:17 PM,77,1:48 PM,108,1:44 PM,104,12:40 PM,40,true,https://calibrate.day/light/rotterdam-nl
+19,Córdoba,AR,Argentina,2106734,-31.4065,-64.1885,America/Argentina/Cordoba,1:17 PM,77,1:31 PM,91,1:19 PM,79,1:15 PM,75,false,https://calibrate.day/light/cordoba-ar
+20,Ufa,RU,Russia,1120547,54.7431,55.9678,Asia/Yekaterinburg,1:16 PM,76,1:30 PM,90,1:18 PM,78,1:14 PM,74,false,https://calibrate.day/light/ufa-ru
+21,Winnipeg,CA,Canada,749607,49.8844,-97.147,America/Winnipeg,1:16 PM,76,1:37 PM,97,1:30 PM,90,1:27 PM,87,true,https://calibrate.day/light/winnipeg-ca
+22,Agadir,MA,Morocco,698310,30.4202,-9.5981,Africa/Casablanca,1:16 PM,76,1:52 PM,112,1:40 PM,100,12:36 PM,36,true,https://calibrate.day/light/agadir-ma
+23,Ipoh,MY,Malaysia,759952,4.5841,101.0829,Asia/Kuala_Lumpur,1:16 PM,76,1:30 PM,90,1:17 PM,77,1:14 PM,74,false,https://calibrate.day/light/ipoh-my
+24,Amsterdam,NL,Netherlands,741636,52.374,4.8897,Europe/Amsterdam,1:15 PM,75,1:47 PM,107,1:42 PM,102,12:38 PM,38,true,https://calibrate.day/light/amsterdam-nl
+25,Perm,RU,Russia,982419,58.0105,56.2502,Asia/Yekaterinburg,1:15 PM,75,1:29 PM,89,1:17 PM,77,1:13 PM,73,false,https://calibrate.day/light/perm-ru
+26,Kampung Baru Subang,MY,Malaysia,833571,3.15,101.5333,Asia/Kuala_Lumpur,1:14 PM,74,1:28 PM,88,1:16 PM,76,1:12 PM,72,false,https://calibrate.day/light/kampung-baru-subang-my
+27,Shah Alam,MY,Malaysia,740750,3.0851,101.5328,Asia/Kuala_Lumpur,1:14 PM,74,1:28 PM,88,1:16 PM,76,1:12 PM,72,false,https://calibrate.day/light/shah-alam-my
+28,Bukit Rahman Putra,MY,Malaysia,607000,3.2173,101.5608,Asia/Kuala_Lumpur,1:14 PM,74,1:28 PM,88,1:16 PM,76,1:12 PM,72,false,https://calibrate.day/light/bukit-rahman-putra-my
+29,Subang Jaya,MY,Malaysia,708296,3.0438,101.5806,Asia/Kuala_Lumpur,1:14 PM,74,1:28 PM,88,1:15 PM,75,1:12 PM,72,false,https://calibrate.day/light/subang-jaya-my
+30,Petaling Jaya,MY,Malaysia,807879,3.1073,101.6067,Asia/Kuala_Lumpur,1:14 PM,74,1:28 PM,88,1:15 PM,75,1:11 PM,71,false,https://calibrate.day/light/petaling-jaya-my
+31,Marseille,FR,France,877215,43.297,5.3811,Europe/Paris,1:14 PM,74,1:45 PM,105,1:40 PM,100,12:37 PM,37,true,https://calibrate.day/light/marseille-fr
+32,Kuala Lumpur,MY,Malaysia,1453975,3.1412,101.6865,Asia/Kuala_Lumpur,1:13 PM,73,1:27 PM,87,1:15 PM,75,1:11 PM,71,false,https://calibrate.day/light/kuala-lumpur-my
+33,Panzhihua,CN,China,787177,26.5851,101.7128,Asia/Shanghai,1:13 PM,73,1:27 PM,87,1:15 PM,75,1:11 PM,71,false,https://calibrate.day/light/panzhihua-cn
+34,Xining,CN,China,2467965,36.6255,101.7574,Asia/Shanghai,1:13 PM,73,1:27 PM,87,1:15 PM,75,1:11 PM,71,false,https://calibrate.day/light/xining-cn
+35,Vladivostok,RU,Russia,604901,43.1056,131.8735,Asia/Vladivostok,1:13 PM,73,1:27 PM,87,1:14 PM,74,1:10 PM,70,false,https://calibrate.day/light/vladivostok-ru
+36,San Antonio,US,United States,1526656,29.4241,-98.4936,America/Chicago,1:12 PM,72,1:43 PM,103,1:36 PM,96,12:32 PM,32,true,https://calibrate.day/light/san-antonio-us
+37,İzmir,TR,Türkiye,2938292,38.4127,27.1384,Europe/Istanbul,1:12 PM,72,1:26 PM,86,1:13 PM,73,1:09 PM,69,false,https://calibrate.day/light/izmir-tr
+38,Dakar,SN,Senegal,2646503,14.6937,-17.4441,Africa/Dakar,1:10 PM,70,1:24 PM,84,1:12 PM,72,1:08 PM,68,false,https://calibrate.day/light/dakar-sn
+39,Minsk,BY,Belarus,1742124,53.9002,27.5665,Europe/Minsk,1:10 PM,70,1:24 PM,84,1:12 PM,72,1:08 PM,68,false,https://calibrate.day/light/minsk-by
+40,Detroit,US,United States,645705,42.3314,-83.0457,America/Detroit,1:10 PM,70,1:41 PM,101,1:34 PM,94,12:30 PM,30,true,https://calibrate.day/light/detroit-us
+41,Pikine,SN,Senegal,1170791,14.7646,-17.3907,Africa/Dakar,1:10 PM,70,1:24 PM,84,1:11 PM,71,1:08 PM,68,false,https://calibrate.day/light/pikine-sn
+42,Marrakesh,MA,Morocco,995871,31.6342,-7.9999,Africa/Casablanca,1:10 PM,70,1:46 PM,106,1:34 PM,94,12:30 PM,30,true,https://calibrate.day/light/marrakesh-ma
+43,Columbus,US,United States,913175,39.9612,-82.9988,America/New_York,1:10 PM,70,1:41 PM,101,1:34 PM,94,12:30 PM,30,true,https://calibrate.day/light/columbus-us-4509177
+44,Wuwei,CN,China,1010295,37.9267,102.632,Asia/Shanghai,1:10 PM,70,1:24 PM,84,1:11 PM,71,1:07 PM,67,false,https://calibrate.day/light/wuwei-cn
+45,Kunming,CN,China,5950578,25.0389,102.7183,Asia/Shanghai,1:09 PM,69,1:23 PM,83,1:11 PM,71,1:07 PM,67,false,https://calibrate.day/light/kunming-cn
+46,Austin,US,United States,974447,30.2672,-97.7431,America/Chicago,1:09 PM,69,1:40 PM,100,1:33 PM,93,12:29 PM,29,true,https://calibrate.day/light/austin-us
+47,Ya'an,CN,China,612056,29.9852,102.999,Asia/Shanghai,1:08 PM,68,1:22 PM,82,1:10 PM,70,1:06 PM,66,false,https://calibrate.day/light/ya-an-cn
+48,Casablanca,MA,Morocco,3665954,33.5883,-7.6114,Africa/Casablanca,1:08 PM,68,1:44 PM,104,1:32 PM,92,12:29 PM,29,true,https://calibrate.day/light/casablanca-ma
+49,Düsseldorf,DE,Germany,618685,51.2232,6.7793,Europe/Berlin,1:08 PM,68,1:39 PM,99,1:35 PM,95,12:31 PM,31,true,https://calibrate.day/light/dusseldorf-de
+50,Oklahoma City,US,United States,681054,35.4676,-97.5164,America/Chicago,1:08 PM,68,1:39 PM,99,1:32 PM,92,12:28 PM,28,true,https://calibrate.day/light/oklahoma-city-us
+51,Tripoli,LY,Libya,1302947,32.8874,13.1873,Africa/Tripoli,1:07 PM,67,1:21 PM,81,1:09 PM,69,1:05 PM,65,false,https://calibrate.day/light/tripoli-ly
+52,Köln,DE,Germany,1024621,50.9333,6.95,Europe/Berlin,1:07 PM,67,1:39 PM,99,1:34 PM,94,12:30 PM,30,true,https://calibrate.day/light/koln-de
+53,Havana,CU,Cuba,2163824,23.133,-82.383,America/Havana,1:07 PM,67,1:38 PM,98,1:31 PM,91,12:28 PM,28,true,https://calibrate.day/light/havana-cu
+54,Essen,DE,Germany,593085,51.4566,7.0123,Europe/Berlin,1:07 PM,67,1:38 PM,98,1:34 PM,94,12:30 PM,30,true,https://calibrate.day/light/essen-de
+55,Fort Worth,US,United States,1008106,32.7254,-97.3208,America/Chicago,1:07 PM,67,1:38 PM,98,1:31 PM,91,12:27 PM,27,true,https://calibrate.day/light/fort-worth-us
+56,Omsk,RU,Russia,1172070,54.9924,73.3686,Asia/Omsk,1:07 PM,67,1:21 PM,81,1:08 PM,68,1:04 PM,64,false,https://calibrate.day/light/omsk-ru
+57,Ashgabat,TM,Turkmenistan,1030063,37.95,58.3833,Asia/Ashgabat,1:07 PM,67,1:21 PM,81,1:08 PM,68,1:04 PM,64,false,https://calibrate.day/light/ashgabat-tm
+58,Mengzi,CN,China,595100,23.3678,103.3821,Asia/Shanghai,1:07 PM,67,1:21 PM,81,1:08 PM,68,1:04 PM,64,false,https://calibrate.day/light/mengzi-cn
+59,Esenyurt,TR,Türkiye,983571,41.027,28.6773,Europe/Istanbul,1:05 PM,65,1:19 PM,79,1:07 PM,67,1:03 PM,63,false,https://calibrate.day/light/esenyurt-tr
+60,Zhaotong,CN,China,787845,27.3167,103.7167,Asia/Shanghai,1:05 PM,65,1:19 PM,79,1:07 PM,67,1:03 PM,63,false,https://calibrate.day/light/zhaotong-cn
+61,Johor Bahru,MY,Malaysia,858118,1.4655,103.7578,Asia/Kuala_Lumpur,1:05 PM,65,1:19 PM,79,1:07 PM,67,1:03 PM,63,false,https://calibrate.day/light/johor-bahru-my
+62,Leshan,CN,China,662814,29.5623,103.7639,Asia/Shanghai,1:05 PM,65,1:19 PM,79,1:07 PM,67,1:03 PM,63,false,https://calibrate.day/light/leshan-cn
+63,Qujing,CN,China,1408500,25.4833,103.7833,Asia/Shanghai,1:05 PM,65,1:19 PM,79,1:07 PM,67,1:03 PM,63,false,https://calibrate.day/light/qujing-cn
+64,Küçükçekmece,TR,Türkiye,792030,40.991,28.7712,Europe/Istanbul,1:05 PM,65,1:19 PM,79,1:07 PM,67,1:03 PM,63,false,https://calibrate.day/light/kucukcekmece-tr
+65,Rabat,MA,Morocco,1655753,34.0133,-6.8325,Africa/Casablanca,1:05 PM,65,1:41 PM,101,1:29 PM,89,12:25 PM,25,true,https://calibrate.day/light/rabat-ma
+66,Salé,MA,Morocco,972299,34.0531,-6.7985,Africa/Casablanca,1:05 PM,65,1:41 PM,101,1:29 PM,89,12:25 PM,25,true,https://calibrate.day/light/sale-ma
+67,Dallas,US,United States,1326087,32.7831,-96.8067,America/Chicago,1:05 PM,65,1:36 PM,96,1:29 PM,89,12:25 PM,25,true,https://calibrate.day/light/dallas-us
+68,Singapore,SG,Singapore,5638700,1.2897,103.8501,Asia/Singapore,1:05 PM,65,1:19 PM,79,1:06 PM,66,1:03 PM,63,false,https://calibrate.day/light/singapore-sg
+69,Lanzhou,CN,China,4359446,36.057,103.8399,Asia/Shanghai,1:05 PM,65,1:19 PM,79,1:06 PM,66,1:03 PM,63,false,https://calibrate.day/light/lanzhou-cn
+70,Meishan,CN,China,1107742,30.0439,103.837,Asia/Shanghai,1:05 PM,65,1:19 PM,79,1:06 PM,66,1:03 PM,63,false,https://calibrate.day/light/meishan-cn
+71,Bağcılar,TR,Türkiye,740069,41.039,28.8567,Europe/Istanbul,1:05 PM,65,1:19 PM,79,1:06 PM,66,1:03 PM,63,false,https://calibrate.day/light/bagcilar-tr
+72,Chihuahua,MX,Mexico,925762,28.6353,-106.0889,America/Chihuahua,1:04 PM,64,1:18 PM,78,1:06 PM,66,1:03 PM,63,false,https://calibrate.day/light/chihuahua-mx
+73,Turin,IT,Italy,847287,45.0705,7.6868,Europe/Rome,1:04 PM,64,1:36 PM,96,1:31 PM,91,12:27 PM,27,true,https://calibrate.day/light/turin-it
+74,Istanbul,TR,Türkiye,15701602,41.0138,28.9497,Europe/Istanbul,1:04 PM,64,1:18 PM,78,1:06 PM,66,1:02 PM,62,false,https://calibrate.day/light/istanbul-tr
+75,Jacksonville,US,United States,1009833,30.3322,-81.6556,America/New_York,1:04 PM,64,1:35 PM,95,1:28 PM,88,12:25 PM,25,true,https://calibrate.day/light/jacksonville-us
+76,Chengdu,CN,China,20937757,30.6667,104.0667,Asia/Shanghai,1:04 PM,64,1:18 PM,78,1:05 PM,65,1:02 PM,62,false,https://calibrate.day/light/chengdu-cn
+77,Nouakchott,MR,Mauritania,1184530,18.0858,-15.9785,Africa/Nouakchott,1:04 PM,64,1:18 PM,78,1:06 PM,66,1:02 PM,62,false,https://calibrate.day/light/nouakchott-mr
+78,Bursa,TR,Türkiye,3101833,40.1956,29.0601,Europe/Istanbul,1:04 PM,64,1:18 PM,78,1:06 PM,66,1:02 PM,62,false,https://calibrate.day/light/bursa-tr
+79,Touba,SN,Senegal,1120824,14.8623,-15.8753,Africa/Dakar,1:04 PM,64,1:18 PM,78,1:05 PM,65,1:02 PM,62,false,https://calibrate.day/light/touba-sn
+80,Irkutsk,RU,Russia,623869,52.2957,104.2908,Asia/Irkutsk,1:03 PM,63,1:17 PM,77,1:05 PM,65,1:01 PM,61,false,https://calibrate.day/light/irkutsk-ru
+81,Rosario,AR,Argentina,948312,-32.9468,-60.6393,America/Argentina/Cordoba,1:03 PM,63,1:17 PM,77,1:04 PM,64,1:01 PM,61,false,https://calibrate.day/light/rosario-ar
+82,Oran,DZ,Algeria,803329,35.6991,-0.6359,Africa/Algiers,1:03 PM,63,1:17 PM,77,1:04 PM,64,1:01 PM,61,false,https://calibrate.day/light/oran-dz
+83,Deyang,CN,China,735070,31.1302,104.382,Asia/Shanghai,1:03 PM,63,1:17 PM,77,1:04 PM,64,1:00 PM,60,false,https://calibrate.day/light/deyang-cn
+84,Yerevan,AM,Armenia,1144700,40.1777,44.5126,Asia/Yerevan,1:02 PM,62,1:16 PM,76,1:04 PM,64,1:00 PM,60,false,https://calibrate.day/light/yerevan-am
+85,Sofia,BG,Bulgaria,1152556,42.6975,23.3242,Europe/Sofia,1:02 PM,62,1:33 PM,93,1:29 PM,89,12:25 PM,25,true,https://calibrate.day/light/sofia-bg
+86,Bishkek,KG,Kyrgyzstan,900000,42.87,74.59,Asia/Bishkek,1:02 PM,62,1:16 PM,76,1:03 PM,63,1:00 PM,60,false,https://calibrate.day/light/bishkek-kg
+87,Ziyang,CN,China,905729,30.1211,104.6481,Asia/Shanghai,1:02 PM,62,1:16 PM,76,1:03 PM,63,12:59 PM,59,false,https://calibrate.day/light/ziyang-cn
+88,Yibin,CN,China,836340,28.7593,104.6399,Asia/Shanghai,1:02 PM,62,1:16 PM,76,1:03 PM,63,12:59 PM,59,false,https://calibrate.day/light/yibin-cn
+89,Mianyang,CN,China,1550000,31.4678,104.6817,Asia/Shanghai,1:01 PM,61,1:15 PM,75,1:03 PM,63,12:59 PM,59,false,https://calibrate.day/light/mianyang-cn
+90,Zigong,CN,China,1262064,29.3416,104.7769,Asia/Shanghai,1:01 PM,61,1:15 PM,75,1:03 PM,63,12:59 PM,59,false,https://calibrate.day/light/zigong-cn
+91,Charlotte,US,United States,911311,35.2271,-80.8431,America/New_York,1:01 PM,61,1:32 PM,92,1:25 PM,85,12:22 PM,22,true,https://calibrate.day/light/charlotte-us
+92,Tbilisi,GE,Georgia,1049498,41.6914,44.8341,Asia/Tbilisi,1:01 PM,61,1:15 PM,75,1:02 PM,62,12:59 PM,59,false,https://calibrate.day/light/tbilisi-ge
+93,Tangier,MA,Morocco,1035141,35.7673,-5.7998,Africa/Casablanca,1:01 PM,61,1:37 PM,97,1:25 PM,85,12:21 PM,21,true,https://calibrate.day/light/tangier-ma
+94,Liupanshui,CN,China,1320825,26.5944,104.8333,Asia/Shanghai,1:01 PM,61,1:15 PM,75,1:02 PM,62,12:59 PM,59,false,https://calibrate.day/light/liupanshui-cn
+95,Frankfurt am Main,DE,Germany,650000,50.1155,8.6842,Europe/Berlin,1:00 PM,60,1:32 PM,92,1:27 PM,87,12:23 PM,23,true,https://calibrate.day/light/frankfurt-am-main-de
+96,Dublin,IE,Ireland,1024027,53.3331,-6.2489,Europe/Dublin,1:00 PM,60,1:31 PM,91,1:27 PM,87,12:23 PM,23,true,https://calibrate.day/light/dublin-ie
+97,Athens,GR,Greece,664046,37.9838,23.7278,Europe/Athens,1:00 PM,60,1:31 PM,91,1:27 PM,87,12:23 PM,23,true,https://calibrate.day/light/athens-gr
+98,Vancouver,CA,Canada,662248,49.2497,-123.1193,America/Vancouver,1:00 PM,60,1:21 PM,81,1:14 PM,74,1:11 PM,71,true,https://calibrate.day/light/vancouver-ca
+99,Neijiang,CN,China,1251095,29.5835,105.0622,Asia/Shanghai,1:00 PM,60,1:14 PM,74,1:02 PM,62,12:58 PM,58,false,https://calibrate.day/light/neijiang-cn
+100,Khabarovsk,RU,Russia,618150,48.462,135.0971,Asia/Vladivostok,1:00 PM,60,1:14 PM,74,1:01 PM,61,12:57 PM,57,false,https://calibrate.day/light/khabarovsk-ru

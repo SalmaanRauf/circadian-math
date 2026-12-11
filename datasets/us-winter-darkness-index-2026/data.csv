@@ -1,0 +1,101 @@
+rank_latest_sunrise,population_rank,city,state,population,latitude,longitude,iana_timezone,solstice_date,civil_dawn_local,sunrise_local,solar_noon_local,sunset_local,daylight_minutes,daylight_hours,minutes_dark_after_7am,solar_noon_offset_minutes,rank_earliest_sunset,rank_shortest_daylight,calibrate_light_url
+1,67,Anchorage,AK,289600,61.2181,-149.9003,America/Anchorage,2026-12-21,9:12 AM,10:15 AM,12:58 PM,3:42 PM,327,5.45,195,58,1,1,https://calibrate.day/tools/morning-light-planner
+2,94,Boise,ID,235684,43.6135,-116.2034,America/Boise,2026-12-21,7:42 AM,8:15 AM,12:43 PM,5:11 PM,536,8.93,75,43,64,7,https://calibrate.day/tools/morning-light-planner
+3,79,Fort Wayne,IN,260326,41.1306,-85.1289,America/Indiana/Indianapolis,2026-12-21,7:31 AM,8:03 AM,12:39 PM,5:15 PM,552,9.20,63,39,67,16,https://calibrate.day/tools/morning-light-planner
+4,16,Indianapolis,IN,887642,39.7684,-86.158,America/Indiana/Indianapolis,2026-12-21,7:32 AM,8:02 AM,12:43 PM,5:23 PM,561,9.35,62,43,72,25,https://calibrate.day/light/indianapolis-us
+5,26,Detroit,MI,645705,42.3314,-83.0457,America/Detroit,2026-12-21,7:26 AM,7:58 AM,12:30 PM,5:03 PM,545,9.08,58,30,54,11,https://calibrate.day/light/detroit-us
+6,75,Toledo,OH,265638,41.6639,-83.5552,America/New_York,2026-12-21,7:26 AM,7:58 AM,12:32 PM,5:07 PM,549,9.15,58,32,58,14,https://calibrate.day/tools/morning-light-planner
+7,29,Louisville,KY,624444,38.2542,-85.7594,America/Kentucky/Louisville,2026-12-21,7:27 AM,7:56 AM,12:41 PM,5:26 PM,570,9.50,56,41,83,36,https://calibrate.day/light/louisville-us
+8,18,Seattle,WA,780995,47.6062,-122.3321,America/Los_Angeles,2026-12-21,7:19 AM,7:55 AM,12:08 PM,4:21 PM,506,8.43,55,8,5,3,https://calibrate.day/light/seattle-us
+9,61,Cincinnati,OH,311097,39.1271,-84.5144,America/New_York,2026-12-21,7:24 AM,7:54 AM,12:36 PM,5:19 PM,565,9.42,54,36,69,30,https://calibrate.day/tools/morning-light-planner
+10,52,Cleveland,OH,365379,41.4995,-81.6954,America/New_York,2026-12-21,7:18 AM,7:50 AM,12:25 PM,5:00 PM,550,9.17,50,25,52,15,https://calibrate.day/tools/morning-light-planner
+11,14,Columbus,OH,913175,39.9612,-82.9988,America/New_York,2026-12-21,7:20 AM,7:50 AM,12:30 PM,5:10 PM,560,9.33,50,30,62,23,https://calibrate.day/light/columbus-us-4509177
+12,58,Lexington,KY,320347,37.9887,-84.4777,America/New_York,2026-12-21,7:21 AM,7:50 AM,12:36 PM,5:22 PM,572,9.53,50,36,71,38,https://calibrate.day/tools/morning-light-planner
+13,25,Portland,OR,652503,45.5234,-122.6762,America/Los_Angeles,2026-12-21,7:14 AM,7:48 AM,12:09 PM,4:30 PM,522,8.70,48,9,8,4,https://calibrate.day/light/portland-us
+14,48,Minneapolis,MN,410939,44.98,-93.2638,America/Chicago,2026-12-21,7:14 AM,7:48 AM,12:11 PM,4:34 PM,526,8.77,48,11,15,5,https://calibrate.day/tools/morning-light-planner
+15,65,Saint Paul,MN,303176,44.9444,-93.0933,America/Chicago,2026-12-21,7:14 AM,7:48 AM,12:11 PM,4:34 PM,526,8.77,48,11,16,6,https://calibrate.day/tools/morning-light-planner
+16,66,Lincoln,NE,294757,40.8,-96.667,America/Chicago,2026-12-21,7:17 AM,7:48 AM,12:25 PM,5:02 PM,554,9.23,48,25,53,18,https://calibrate.day/tools/morning-light-planner
+17,85,Lubbock,TX,249042,33.5779,-101.8552,America/Chicago,2026-12-21,7:20 AM,7:48 AM,12:46 PM,5:44 PM,596,9.93,48,46,98,70,https://calibrate.day/tools/morning-light-planner
+18,38,Omaha,NE,486051,41.2563,-95.9404,America/Chicago,2026-12-21,7:15 AM,7:46 AM,12:22 PM,4:58 PM,552,9.20,46,22,49,17,https://calibrate.day/tools/morning-light-planner
+19,80,Buffalo,NY,258071,42.8865,-78.8784,America/New_York,2026-12-21,7:11 AM,7:43 AM,12:14 PM,4:44 PM,541,9.02,43,14,24,10,https://calibrate.day/tools/morning-light-planner
+20,49,Wichita,KS,396119,37.6922,-97.3375,America/Chicago,2026-12-21,7:12 AM,7:41 AM,12:28 PM,5:14 PM,573,9.55,41,28,66,39,https://calibrate.day/tools/morning-light-planner
+21,64,Pittsburgh,PA,304391,40.4406,-79.9959,America/New_York,2026-12-21,7:09 AM,7:40 AM,12:18 PM,4:57 PM,557,9.28,40,18,48,22,https://calibrate.day/tools/morning-light-planner
+22,36,Atlanta,GA,510823,33.749,-84.388,America/New_York,2026-12-21,7:11 AM,7:39 AM,12:36 PM,5:33 PM,594,9.90,39,36,89,64,https://calibrate.day/tools/morning-light-planner
+23,98,Spokane,WA,229447,47.6597,-117.4291,America/Los_Angeles,2026-12-21,6:59 AM,7:36 AM,11:48 AM,4:01 PM,505,8.42,36,-12,2,2,https://calibrate.day/tools/morning-light-planner
+24,22,Oklahoma City,OK,681054,35.4676,-97.5164,America/Chicago,2026-12-21,7:07 AM,7:36 AM,12:28 PM,5:21 PM,585,9.75,36,28,70,58,https://calibrate.day/light/oklahoma-city-us
+25,40,Kansas City,MO,475378,39.0997,-94.5786,America/Chicago,2026-12-21,7:04 AM,7:34 AM,12:17 PM,4:59 PM,565,9.42,34,17,50,31,https://calibrate.day/tools/morning-light-planner
+26,47,Tulsa,OK,413066,36.154,-95.9928,America/Chicago,2026-12-21,7:03 AM,7:31 AM,12:22 PM,5:13 PM,582,9.70,31,22,65,50,https://calibrate.day/tools/morning-light-planner
+27,5,Phoenix,AZ,1650070,33.4484,-112.074,America/Phoenix,2026-12-21,7:01 AM,7:29 AM,12:27 PM,5:25 PM,596,9.93,29,27,80,71,https://calibrate.day/light/phoenix-us
+28,88,Glendale,AZ,240126,33.5386,-112.186,America/Phoenix,2026-12-21,7:02 AM,7:29 AM,12:27 PM,5:25 PM,596,9.93,29,27,81,72,https://calibrate.day/tools/morning-light-planner
+29,87,Winston-Salem,NC,241218,36.0999,-80.2442,America/New_York,2026-12-21,7:00 AM,7:28 AM,12:19 PM,5:10 PM,582,9.70,28,19,63,51,https://calibrate.day/tools/morning-light-planner
+30,15,Charlotte,NC,911311,35.2271,-80.8431,America/New_York,2026-12-21,7:00 AM,7:28 AM,12:22 PM,5:15 PM,587,9.78,28,22,68,59,https://calibrate.day/light/charlotte-us
+31,42,Mesa,AZ,471825,33.4223,-111.8226,America/Phoenix,2026-12-21,7:00 AM,7:28 AM,12:26 PM,5:24 PM,596,9.93,28,26,74,73,https://calibrate.day/tools/morning-light-planner
+32,92,Scottsdale,AZ,236839,33.5092,-111.899,America/Phoenix,2026-12-21,7:00 AM,7:28 AM,12:26 PM,5:24 PM,596,9.93,28,26,75,74,https://calibrate.day/tools/morning-light-planner
+33,11,Fort Worth,TX,1008106,32.7254,-97.3208,America/Chicago,2026-12-21,7:00 AM,7:28 AM,12:27 PM,5:28 PM,600,10.00,28,27,87,80,https://calibrate.day/light/fort-worth-us
+34,78,Chandler,AZ,260828,33.3062,-111.8412,America/Phoenix,2026-12-21,7:00 AM,7:27 AM,12:26 PM,5:24 PM,597,9.95,27,26,76,75,https://calibrate.day/tools/morning-light-planner
+35,86,Gilbert,AZ,247542,33.3528,-111.789,America/Phoenix,2026-12-21,7:00 AM,7:27 AM,12:25 PM,5:24 PM,597,9.95,27,25,77,76,https://calibrate.day/tools/morning-light-planner
+36,50,Arlington,TX,388125,32.7357,-97.1081,America/Chicago,2026-12-21,7:00 AM,7:27 AM,12:27 PM,5:27 PM,600,10.00,27,27,85,81,https://calibrate.day/tools/morning-light-planner
+37,72,Madison,WI,280305,43.0731,-89.4012,America/Chicago,2026-12-21,6:54 AM,7:26 AM,11:56 AM,4:26 PM,540,9.00,26,-4,7,8,https://calibrate.day/tools/morning-light-planner
+38,69,Greensboro,NC,285342,36.0726,-79.792,America/New_York,2026-12-21,6:58 AM,7:26 AM,12:17 PM,5:09 PM,583,9.72,26,17,61,54,https://calibrate.day/tools/morning-light-planner
+39,70,Plano,TX,283558,33.0198,-96.6989,America/Chicago,2026-12-21,6:59 AM,7:26 AM,12:25 PM,5:24 PM,598,9.97,26,25,78,77,https://calibrate.day/tools/morning-light-planner
+40,9,Dallas,TX,1326087,32.7831,-96.8067,America/Chicago,2026-12-21,6:58 AM,7:26 AM,12:25 PM,5:25 PM,599,9.98,26,25,82,78,https://calibrate.day/light/dallas-us
+41,93,Irving,TX,236607,32.814,-96.9489,America/Chicago,2026-12-21,6:59 AM,7:26 AM,12:26 PM,5:26 PM,600,10.00,26,26,84,82,https://calibrate.day/tools/morning-light-planner
+42,91,Garland,TX,236897,32.9126,-96.6389,America/Chicago,2026-12-21,6:58 AM,7:25 AM,12:25 PM,5:24 PM,599,9.98,25,25,79,79,https://calibrate.day/tools/morning-light-planner
+43,7,San Antonio,TX,1526656,29.4241,-98.4936,America/Chicago,2026-12-21,6:58 AM,7:25 AM,12:32 PM,5:40 PM,615,10.25,25,32,96,92,https://calibrate.day/light/san-antonio-us
+44,84,Laredo,TX,256153,27.5064,-99.5075,America/Chicago,2026-12-21,6:59 AM,7:24 AM,12:36 PM,5:48 PM,624,10.40,24,36,99,96,https://calibrate.day/tools/morning-light-planner
+45,30,Baltimore,MD,585708,39.2904,-76.6122,America/New_York,2026-12-21,6:53 AM,7:23 AM,12:05 PM,4:47 PM,564,9.40,23,5,26,29,https://calibrate.day/tools/morning-light-planner
+46,20,Washington,DC,689545,38.8951,-77.0364,America/New_York,2026-12-21,6:53 AM,7:23 AM,12:06 PM,4:50 PM,567,9.45,23,6,38,32,https://calibrate.day/light/washington-us
+47,13,Austin,TX,974447,30.2672,-97.7431,America/Chicago,2026-12-21,6:57 AM,7:23 AM,12:29 PM,5:35 PM,612,10.20,23,29,91,88,https://calibrate.day/light/austin-us
+48,17,San Francisco,CA,827526,37.7749,-122.4194,America/Los_Angeles,2026-12-21,6:52 AM,7:22 AM,12:08 PM,4:55 PM,573,9.55,22,8,46,40,https://calibrate.day/light/san-francisco-us
+49,81,Durham,NC,257636,35.994,-78.8986,America/New_York,2026-12-21,6:54 AM,7:22 AM,12:14 PM,5:05 PM,583,9.72,22,14,55,55,https://calibrate.day/tools/morning-light-planner
+50,45,Oakland,CA,419267,37.8044,-122.2708,America/Los_Angeles,2026-12-21,6:52 AM,7:21 AM,12:07 PM,4:54 PM,573,9.55,21,7,44,41,https://calibrate.day/tools/morning-light-planner
+51,100,Richmond,VA,226610,37.5538,-77.4603,America/New_York,2026-12-21,6:52 AM,7:21 AM,12:08 PM,4:55 PM,574,9.57,21,8,47,42,https://calibrate.day/tools/morning-light-planner
+52,39,Raleigh,NC,482295,35.7721,-78.6386,America/New_York,2026-12-21,6:52 AM,7:21 AM,12:13 PM,5:05 PM,584,9.73,21,13,56,57,https://calibrate.day/tools/morning-light-planner
+53,33,Tucson,AZ,542629,32.2217,-110.9265,America/Phoenix,2026-12-21,6:54 AM,7:21 AM,12:22 PM,5:23 PM,602,10.03,21,22,73,85,https://calibrate.day/tools/morning-light-planner
+54,32,Milwaukee,WI,563531,43.0389,-87.9065,America/Chicago,2026-12-21,6:48 AM,7:20 AM,11:50 AM,4:20 PM,540,9.00,20,-10,4,9,https://calibrate.day/tools/morning-light-planner
+55,35,Sacramento,CA,524943,38.5816,-121.4944,America/Los_Angeles,2026-12-21,6:50 AM,7:20 AM,12:04 PM,4:48 PM,568,9.47,20,4,33,34,https://calibrate.day/tools/morning-light-planner
+56,6,Philadelphia,PA,1573916,39.9524,-75.1636,America/New_York,2026-12-21,6:48 AM,7:19 AM,11:59 AM,4:39 PM,560,9.33,19,-1,19,24,https://calibrate.day/light/philadelphia-us
+57,97,Fremont,CA,232206,37.5483,-121.9886,America/Los_Angeles,2026-12-21,6:50 AM,7:19 AM,12:06 PM,4:53 PM,574,9.57,19,6,42,43,https://calibrate.day/tools/morning-light-planner
+58,10,Jacksonville,FL,1009833,30.3322,-81.6556,America/New_York,2026-12-21,6:53 AM,7:19 AM,12:25 PM,5:31 PM,612,10.20,19,25,88,89,https://calibrate.day/light/jacksonville-us
+59,19,Denver,CO,729019,39.7392,-104.9847,America/Denver,2026-12-21,6:47 AM,7:18 AM,11:58 AM,4:39 PM,561,9.35,18,-2,20,26,https://calibrate.day/light/denver-us
+60,63,Stockton,CA,305658,37.9577,-121.2908,America/Los_Angeles,2026-12-21,6:48 AM,7:18 AM,12:03 PM,4:49 PM,571,9.52,18,3,37,37,https://calibrate.day/tools/morning-light-planner
+61,12,San Jose,CA,997368,37.3394,-121.895,America/Los_Angeles,2026-12-21,6:49 AM,7:18 AM,12:06 PM,4:54 PM,576,9.60,18,6,45,44,https://calibrate.day/light/san-jose-us
+62,1,New York City,NY,8804190,40.7143,-74.006,America/New_York,2026-12-21,6:46 AM,7:17 AM,11:54 AM,4:32 PM,555,9.25,17,-6,12,19,https://calibrate.day/light/new-york-city-us
+63,76,Jersey City,NJ,264290,40.7282,-74.0776,America/New_York,2026-12-21,6:46 AM,7:17 AM,11:54 AM,4:32 PM,555,9.25,17,-6,13,20,https://calibrate.day/tools/morning-light-planner
+64,71,Newark,NJ,281944,40.7357,-74.1724,America/New_York,2026-12-21,6:46 AM,7:17 AM,11:55 AM,4:33 PM,556,9.27,17,-5,14,21,https://calibrate.day/tools/morning-light-planner
+65,54,Aurora,CO,359407,39.7294,-104.8319,America/Denver,2026-12-21,6:47 AM,7:17 AM,11:58 AM,4:38 PM,561,9.35,17,-2,18,27,https://calibrate.day/tools/morning-light-planner
+66,46,Tampa,FL,414547,27.9475,-82.4584,America/New_York,2026-12-21,6:51 AM,7:17 AM,12:28 PM,5:39 PM,622,10.37,17,28,94,94,https://calibrate.day/tools/morning-light-planner
+67,82,St. Petersburg,FL,257083,27.7709,-82.6793,America/New_York,2026-12-21,6:52 AM,7:17 AM,12:29 PM,5:41 PM,624,10.40,17,29,97,97,https://calibrate.day/tools/morning-light-planner
+68,77,Reno,NV,264165,39.5296,-119.8138,America/Los_Angeles,2026-12-21,6:46 AM,7:16 AM,11:57 AM,4:39 PM,563,9.38,16,-3,21,28,https://calibrate.day/tools/morning-light-planner
+69,60,Corpus Christi,TX,316239,27.8006,-97.3964,America/Chicago,2026-12-21,6:51 AM,7:16 AM,12:28 PM,5:39 PM,623,10.38,16,28,95,95,https://calibrate.day/tools/morning-light-planner
+70,3,Chicago,IL,2664452,41.85,-87.65,America/Chicago,2026-12-21,6:43 AM,7:15 AM,11:49 AM,4:23 PM,548,9.13,15,-11,6,13,https://calibrate.day/light/chicago-us
+71,73,St. Louis,MO,279695,38.6273,-90.1979,America/Chicago,2026-12-21,6:45 AM,7:15 AM,11:59 AM,4:43 PM,568,9.47,15,-1,23,35,https://calibrate.day/tools/morning-light-planner
+72,43,Colorado Springs,CO,456568,38.8339,-104.8214,America/Denver,2026-12-21,6:44 AM,7:14 AM,11:58 AM,4:41 PM,567,9.45,14,-2,22,33,https://calibrate.day/tools/morning-light-planner
+73,89,Norfolk,VA,238005,36.8468,-76.2852,America/New_York,2026-12-21,6:45 AM,7:14 AM,12:03 PM,4:52 PM,578,9.63,14,3,40,45,https://calibrate.day/tools/morning-light-planner
+74,95,Chesapeake,VA,235429,36.819,-76.2749,America/New_York,2026-12-21,6:45 AM,7:14 AM,12:03 PM,4:53 PM,579,9.65,14,3,43,47,https://calibrate.day/tools/morning-light-planner
+75,57,Orlando,FL,334854,28.5383,-81.3792,America/New_York,2026-12-21,6:48 AM,7:14 AM,12:24 PM,5:34 PM,620,10.33,14,24,90,93,https://calibrate.day/tools/morning-light-planner
+76,44,Virginia Beach,VA,454808,36.8529,-75.978,America/New_York,2026-12-21,6:44 AM,7:13 AM,12:02 PM,4:51 PM,578,9.63,13,2,39,46,https://calibrate.day/tools/morning-light-planner
+77,4,Houston,TX,2314157,29.7633,-95.3633,America/Chicago,2026-12-21,6:46 AM,7:13 AM,12:20 PM,5:27 PM,614,10.23,13,20,86,91,https://calibrate.day/light/houston-us
+78,31,Albuquerque,NM,564559,35.0845,-106.6511,America/Denver,2026-12-21,6:43 AM,7:11 AM,12:05 PM,4:59 PM,588,9.80,11,5,51,62,https://calibrate.day/tools/morning-light-planner
+79,24,Boston,MA,653833,42.3584,-71.0598,America/New_York,2026-12-21,6:38 AM,7:10 AM,11:42 AM,4:15 PM,545,9.08,10,-18,3,12,https://calibrate.day/light/boston-us
+80,34,Fresno,CA,542107,36.7477,-119.7724,America/Los_Angeles,2026-12-21,6:39 AM,7:08 AM,11:57 AM,4:47 PM,579,9.65,8,-3,27,48,https://calibrate.day/tools/morning-light-planner
+81,28,Memphis,TN,633104,35.1495,-90.049,America/Chicago,2026-12-21,6:37 AM,7:05 AM,11:58 AM,4:52 PM,587,9.78,5,-2,41,60,https://calibrate.day/light/memphis-us
+82,55,Honolulu,HI,350964,21.3069,-157.8583,Pacific/Honolulu,2026-12-21,6:41 AM,7:05 AM,12:30 PM,5:55 PM,650,10.83,5,30,100,100,https://calibrate.day/tools/morning-light-planner
+83,90,Hialeah,FL,237069,25.8576,-80.2781,America/New_York,2026-12-21,6:38 AM,7:04 AM,12:19 PM,5:35 PM,631,10.52,4,19,92,98,https://calibrate.day/tools/morning-light-planner
+84,37,Miami,FL,487014,25.7743,-80.1937,America/New_York,2026-12-21,6:38 AM,7:03 AM,12:19 PM,5:35 PM,632,10.53,3,19,93,99,https://calibrate.day/tools/morning-light-planner
+85,23,El Paso,TX,678815,31.7587,-106.4869,America/Denver,2026-12-21,6:35 AM,7:02 AM,12:04 PM,5:07 PM,605,10.08,2,4,59,86,https://calibrate.day/light/el-paso-us
+86,51,Bakersfield,CA,373640,35.3733,-119.0187,America/Los_Angeles,2026-12-21,6:33 AM,7:01 AM,11:54 AM,4:48 PM,587,9.78,1,-6,34,61,https://calibrate.day/tools/morning-light-planner
+87,99,Baton Rouge,LA,227470,30.4433,-91.1875,America/Chicago,2026-12-21,6:31 AM,6:58 AM,12:03 PM,5:08 PM,610,10.17,0,3,60,87,https://calibrate.day/tools/morning-light-planner
+88,21,Nashville,TN,689447,36.1659,-86.7844,America/Chicago,2026-12-21,6:26 AM,6:55 AM,11:45 AM,4:36 PM,581,9.68,0,-15,17,49,https://calibrate.day/light/nashville-us
+89,2,Los Angeles,CA,3820914,34.0522,-118.2437,America/Los_Angeles,2026-12-21,6:27 AM,6:55 AM,11:51 AM,4:48 PM,593,9.88,0,-9,35,63,https://calibrate.day/light/los-angeles-us
+90,41,Long Beach,CA,474140,33.767,-118.1892,America/Los_Angeles,2026-12-21,6:26 AM,6:54 AM,11:51 AM,4:48 PM,594,9.90,0,-9,36,65,https://calibrate.day/tools/morning-light-planner
+91,56,Anaheim,CA,350742,33.8353,-117.9145,America/Los_Angeles,2026-12-21,6:25 AM,6:53 AM,11:50 AM,4:47 PM,594,9.90,0,-10,28,66,https://calibrate.day/tools/morning-light-planner
+92,62,Santa Ana,CA,310227,33.7456,-117.8678,America/Los_Angeles,2026-12-21,6:25 AM,6:53 AM,11:50 AM,4:47 PM,594,9.90,0,-10,29,67,https://calibrate.day/tools/morning-light-planner
+93,83,Irvine,CA,256927,33.6695,-117.8231,America/Los_Angeles,2026-12-21,6:25 AM,6:52 AM,11:50 AM,4:47 PM,595,9.92,0,-10,30,69,https://calibrate.day/tools/morning-light-planner
+94,53,New Orleans,LA,362701,29.9547,-90.0751,America/Chicago,2026-12-21,6:26 AM,6:52 AM,11:59 AM,5:05 PM,613,10.22,0,-1,57,90,https://calibrate.day/tools/morning-light-planner
+95,59,Riverside,CA,317261,33.9534,-117.3962,America/Los_Angeles,2026-12-21,6:23 AM,6:51 AM,11:48 AM,4:45 PM,594,9.90,0,-12,25,68,https://calibrate.day/tools/morning-light-planner
+96,27,Las Vegas,NV,641903,36.175,-115.1372,America/Los_Angeles,2026-12-21,6:19 AM,6:48 AM,11:39 AM,4:30 PM,582,9.70,0,-21,9,52,https://calibrate.day/light/las-vegas-us
+97,96,North Las Vegas,NV,234807,36.1989,-115.1175,America/Los_Angeles,2026-12-21,6:19 AM,6:48 AM,11:39 AM,4:30 PM,582,9.70,0,-21,10,53,https://calibrate.day/tools/morning-light-planner
+98,68,Henderson,NV,285667,36.0397,-114.9819,America/Los_Angeles,2026-12-21,6:18 AM,6:47 AM,11:38 AM,4:30 PM,583,9.72,0,-22,11,56,https://calibrate.day/tools/morning-light-planner
+99,8,San Diego,CA,1404452,32.7157,-117.1647,America/Los_Angeles,2026-12-21,6:20 AM,6:47 AM,11:47 AM,4:47 PM,600,10.00,0,-13,31,83,https://calibrate.day/light/san-diego-us
+100,74,Chula Vista,CA,265757,32.6401,-117.0842,America/Los_Angeles,2026-12-21,6:19 AM,6:47 AM,11:47 AM,4:47 PM,600,10.00,0,-13,32,84,https://calibrate.day/tools/morning-light-planner
