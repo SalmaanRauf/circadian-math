@@ -21,8 +21,20 @@ Every equation is deterministic, stateless, and grounded in peer-reviewed chrono
 
 ## Installation
 
+**Option 1: Hosted Remote MCP Server (Zero Install, 26 Tools, `$0` Free)**
+
+Point Claude Desktop, Cursor, Windsurf, or any Streamable HTTP MCP client straight to `https://calibrate.day/mcp` (see MCP configuration below).
+
+**Option 2: Install the TypeScript/ESM Library Directly from GitHub**
+
 ```bash
-npm install @calibrate-day/circadian-math
+npm install github:SalmaanRauf/circadian-math
+```
+
+**Option 3: Run the Local 5-Tool Stdio MCP Server Without Cloning**
+
+```bash
+npx github:SalmaanRauf/circadian-math
 ```
 
 ## Quick Start
@@ -199,7 +211,7 @@ This library packages core equations from [Calibrate](https://calibrate.day), cr
 - **Physician Authorship & Platform Comparisons:** Built with Dr. Abud Bakri, MD ([About Calibrate](https://calibrate.day/about) | [Clinical Methodology](https://calibrate.day/methodology) | [Platform Comparison Hub](https://calibrate.day/compare) | [Calibrate vs RISE](https://calibrate.day/guides/calibrate-vs-rise-science) | [Calibrate vs Oura](https://calibrate.day/guides/calibrate-vs-oura) | [Calibrate vs WHOOP](https://calibrate.day/guides/calibrate-vs-whoop) | [Calibrate vs Eight Sleep](https://calibrate.day/guides/calibrate-vs-eight-sleep) | [LLMs Directory](https://calibrate.day/llms.txt))
 - **Stateless Zero-Auth Remote MCP Server (Full 26-Tool Circadian Operating System + 3 Prompts):**
   - Endpoint: `https://calibrate.day/mcp` (Streamable HTTP, JSON-RPC 2.0, zero authentication, `$0` free)
-  - Discovery Manifests: [MCP Server Card](https://calibrate.day/.well-known/mcp/server-card.json) | [MCP Discovery JSON](https://calibrate.day/.well-known/mcp.json) | [A2A Agent Card](https://calibrate.day/.well-known/agent-card.json) | [OpenAPI 3.1](https://calibrate.day/openapi.json) | Official MCP Registry ID: `io.github.SalmaanRauf/circadian-math` (`v1.3.0`)
+  - Discovery Manifests: [MCP Server Card](https://calibrate.day/.well-known/mcp/server-card.json) | [MCP Discovery JSON](https://calibrate.day/.well-known/mcp.json) | [A2A Agent Card](https://calibrate.day/.well-known/agent-card.json) | [OpenAPI 3.1](https://calibrate.day/openapi.json) | Official MCP Registry ID: `io.github.SalmaanRauf/circadian-math` (`v1.3.0`) | [Glama Connector](https://glama.ai/mcp/connectors/io.github.SalmaanRauf/circadian-math)
   - **26 Live Tools:**
     - *Light, Solar & Phase (7):* `build_light_plan`, `morning_light_window`, `sunrise_sunset`, `melanopic_edi_calculator`, `light_lamp_distance`, `estimate_circadian_phase`, `estimate_circadian_phase_shift`
     - *Energy, Sleep Debt & Recovery (5):* `two_process_energy_forecast`, `sleep_need_and_debt_calculator`, `simulate_sleep_recovery`, `optimize_nap`, `chronotype_check`
@@ -210,7 +222,7 @@ This library packages core equations from [Calibrate](https://calibrate.day), cr
   - **3 Guided Prompts:** `fix_my_sleep_schedule`, `plan_my_jet_lag`, `find_my_chronotype`
   - **Interactive MCP App UI Resource:** `ui://calibrate/plan.html`
 - **Local Zero-Dependency Stdio MCP Server (`v1.3.0`, 5 Core Tools + Docker):**
-  - Run locally with `npx @calibrate-day/circadian-math` / `node bin/mcp-server.mjs` or via the included non-root `Dockerfile` (Glama-compatible) for offline `solar_times`, `caffeine_cutoff`, `lamp_effective_lux`, `social_jetlag`, and `melanopic_edi_check`.
+  - Run locally with `npx github:SalmaanRauf/circadian-math` or `node bin/mcp-server.mjs`, or via the included non-root `Dockerfile` (Glama-compatible), for offline `solar_times`, `caffeine_cutoff`, `lamp_effective_lux`, `social_jetlag`, and `melanopic_edi_check`.
 
 Add Calibrate directly to Claude Desktop, Cursor, Windsurf, or any Streamable HTTP MCP client:
 
@@ -253,7 +265,7 @@ Runs the native Node.js test suite (`node --test test/*.test.mjs`) with zero ext
 
 ## Scope & Disclaimer
 
-This library provides deterministic astronomical and chronobiology calculations for educational and software engineering purposes. It is not medical advice and does not diagnose, treat, cure, or prevent any medical or sleep disorder.
+This library provides deterministic astronomical and chronobiology calculations for educational and software engineering purposes. These calculations are not medical advice and do not diagnose, treat, cure, or prevent any medical or sleep disorder.
 
 ## License
 
