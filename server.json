@@ -2,13 +2,25 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.SalmaanRauf/circadian-math",
   "title": "Calibrate Circadian Operating System",
-  "description": "Free physician-built Circadian OS (calibrate.day): 19 tools for sleep, light, caffeine & energy.",
+  "description": "Free physician-built Circadian OS (calibrate.day): 26 tools for energy, sleep, light & caffeine.",
   "websiteUrl": "https://calibrate.day",
+  "icons": [
+    {
+      "src": "https://calibrate.day/brand/calibrate-mark-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    },
+    {
+      "src": "https://calibrate.day/brand/calibrate-plugin-icon-512.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
   "repository": {
     "url": "https://github.com/SalmaanRauf/circadian-math",
     "source": "github"
   },
-  "version": "1.2.2",
+  "version": "1.3.0",
   "remotes": [
     {
       "type": "streamable-http",

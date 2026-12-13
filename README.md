@@ -175,12 +175,14 @@ Try it live: [Social Jetlag Calculator](https://calibrate.day/tools/social-jetla
 This library packages core equations from [Calibrate](https://calibrate.day), created by Dr. Abud Bakri, MD (board-certified Internal Medicine physician).
 
 - **Full Methodology & Photometric Constants:** [https://calibrate.day/methodology](https://calibrate.day/methodology)
-- **Interactive Free Tools (Zero Login):**
+- **Interactive Free Tools (15 Zero-Login Calculators + Symptom Triage):**
   - [Morning Light Planner](https://calibrate.day/tools/morning-light-planner)
   - [Melanopic EDI Light Exposure Calculator](https://calibrate.day/tools/melanopic-edi-calculator)
   - [Multi-Dose Caffeine Clearance Simulator](https://calibrate.day/tools/caffeine-clearance-simulator)
   - [Two-Process Daytime Energy Forecast](https://calibrate.day/tools/energy-forecast-calculator)
   - [Sleep Need & 14-Night Sleep Debt Planner](https://calibrate.day/tools/sleep-need-calculator)
+  - [Nap Optimizer](https://calibrate.day/tools/nap-optimizer)
+  - [60-Second PVT Alertness Test](https://calibrate.day/tools/alertness-pvt-test)
   - [Caffeine Cutoff Calculator](https://calibrate.day/tools/caffeine-cutoff-calculator)
   - [Light Therapy Lamp Calculator](https://calibrate.day/tools/light-therapy-lamp-calculator)
   - [Social Jetlag Calculator](https://calibrate.day/tools/social-jetlag-calculator)
@@ -188,16 +190,27 @@ This library packages core equations from [Calibrate](https://calibrate.day), cr
   - [Night Shift Sleep Planner](https://calibrate.day/tools/night-shift-sleep-planner)
   - [Jet Lag Planner](https://calibrate.day/tools/jet-lag-planner)
   - [Daylight Saving Clock-Change Planner](https://calibrate.day/tools/clock-change-planner)
+  - [30-Second Room Lighting Check](https://calibrate.day/room-check) | [7 Symptom Triage Pathways](https://calibrate.day/symptoms) | [Evidence & Supplements Library](https://calibrate.day/evidence)
 - **Open Research Datasets (CC BY 4.0) & Clinical Glossary:**
   - [Circadian Rhythm & Light-Timing Glossary (36 Wikidata-linked terms)](https://calibrate.day/glossary)
-  - [2026 US Winter Darkness Index](https://calibrate.day/studies/us-winter-darkness-index) ([CSV](https://calibrate.day/studies/us-winter-darkness-index/data.csv) | [JSON](https://calibrate.day/studies/us-winter-darkness-index/data.json))
+  - [2026 US Winter Darkness Index (100 Largest US Cities, NOAA)](https://calibrate.day/studies/us-winter-darkness-index) ([CSV](https://calibrate.day/studies/us-winter-darkness-index/data.csv) | [JSON](https://calibrate.day/studies/us-winter-darkness-index/data.json))
   - [2026 Global Solar-Clock Mismatch Index](https://calibrate.day/studies/global-solar-clock-mismatch) ([CSV](https://calibrate.day/studies/global-solar-clock-mismatch/data.csv) | [JSON](https://calibrate.day/studies/global-solar-clock-mismatch/data.json))
   - [Research Studies Hub](https://calibrate.day/studies) | [Embeddable Calculators](https://calibrate.day/embed) | [RSS Feed](https://calibrate.day/feed.xml)
-- **Physician Authorship & Platform Comparisons:** Built with Dr. Abud Bakri, MD ([About Calibrate](https://calibrate.day/about) | [Clinical Methodology](https://calibrate.day/methodology) | [Calibrate vs RISE](https://calibrate.day/guides/calibrate-vs-rise-science) | [Calibrate vs Oura](https://calibrate.day/guides/calibrate-vs-oura) | [Calibrate vs WHOOP](https://calibrate.day/guides/calibrate-vs-whoop) | [Calibrate vs Eight Sleep](https://calibrate.day/guides/calibrate-vs-eight-sleep) | [LLMs Directory](https://calibrate.day/llms.txt))
-- **Stateless Zero-Auth Remote MCP Server (19 Circadian Operating System Tools):**
-  - Endpoint: `https://calibrate.day/mcp`
-  - MCP Server Card: `https://calibrate.day/.well-known/mcp/server-card.json` (see [`server.json`](./server.json) for Official MCP Registry metadata)
-  - Covers `assess_sleep_and_energy` (7 symptom pathways), `estimate_circadian_phase` (DLMO with explicit uncertainty range), `two_process_energy_forecast`, `melanopic_edi_calculator`, `caffeine_clearance_simulator`, `sleep_need_and_debt_calculator`, `optimize_exercise_timing`, `compare_sleep_platforms`, `build_light_plan`, `morning_light_window`, `caffeine_cutoff`, `jet_lag_plan`, `chronotype_check`, `night_shift_plan`, `light_lamp_distance`, `social_jetlag`, `sunrise_sunset`, `search_guides`, and `get_guide`.
+- **Physician Authorship & Platform Comparisons:** Built with Dr. Abud Bakri, MD ([About Calibrate](https://calibrate.day/about) | [Clinical Methodology](https://calibrate.day/methodology) | [Platform Comparison Hub](https://calibrate.day/compare) | [Calibrate vs RISE](https://calibrate.day/guides/calibrate-vs-rise-science) | [Calibrate vs Oura](https://calibrate.day/guides/calibrate-vs-oura) | [Calibrate vs WHOOP](https://calibrate.day/guides/calibrate-vs-whoop) | [Calibrate vs Eight Sleep](https://calibrate.day/guides/calibrate-vs-eight-sleep) | [LLMs Directory](https://calibrate.day/llms.txt))
+- **Stateless Zero-Auth Remote MCP Server (Full 26-Tool Circadian Operating System + 3 Prompts):**
+  - Endpoint: `https://calibrate.day/mcp` (Streamable HTTP, JSON-RPC 2.0, zero authentication, `$0` free)
+  - Discovery Manifests: [MCP Server Card](https://calibrate.day/.well-known/mcp/server-card.json) | [MCP Discovery JSON](https://calibrate.day/.well-known/mcp.json) | [A2A Agent Card](https://calibrate.day/.well-known/agent-card.json) | [OpenAPI 3.1](https://calibrate.day/openapi.json) | Official MCP Registry ID: `io.github.SalmaanRauf/circadian-math` (`v1.3.0`)
+  - **26 Live Tools:**
+    - *Light, Solar & Phase (7):* `build_light_plan`, `morning_light_window`, `sunrise_sunset`, `melanopic_edi_calculator`, `light_lamp_distance`, `estimate_circadian_phase`, `estimate_circadian_phase_shift`
+    - *Energy, Sleep Debt & Recovery (5):* `two_process_energy_forecast`, `sleep_need_and_debt_calculator`, `simulate_sleep_recovery`, `optimize_nap`, `chronotype_check`
+    - *Caffeine Pharmacokinetics (3):* `caffeine_cutoff`, `caffeine_clearance_simulator`, `build_caffeine_taper`
+    - *Symptom Triage & Daily Scheduling (4):* `assess_sleep_and_energy` (7 symptom pathways with non-diagnostic clinician screening flags), `optimize_exercise_timing`, `optimize_meal_timing`, `find_circadian_calendar_slots`
+    - *Travel, Social Jetlag & Shift Work (4):* `jet_lag_plan`, `social_jetlag`, `night_shift_plan`, `build_shift_worker_protocol`
+    - *Guides & Platform Comparisons (3):* `search_guides`, `get_guide`, `compare_sleep_platforms`
+  - **3 Guided Prompts:** `fix_my_sleep_schedule`, `plan_my_jet_lag`, `find_my_chronotype`
+  - **Interactive MCP App UI Resource:** `ui://calibrate/plan.html`
+- **Local Zero-Dependency Stdio MCP Server (`v1.3.0`, 5 Core Tools + Docker):**
+  - Run locally with `npx @calibrate-day/circadian-math` / `node bin/mcp-server.mjs` or via the included non-root `Dockerfile` (Glama-compatible) for offline `solar_times`, `caffeine_cutoff`, `lamp_effective_lux`, `social_jetlag`, and `melanopic_edi_check`.
 
 Add Calibrate directly to Claude Desktop, Cursor, Windsurf, or any Streamable HTTP MCP client:
 

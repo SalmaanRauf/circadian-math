@@ -43,6 +43,9 @@ test("stdio MCP server handles initialize, tools/list, and tools/call", async ()
   ]);
   assert.equal(res.length, 4);
   assert.equal(res[0].result.serverInfo.name, "calibrate-circadian-math");
+  assert.equal(res[0].result.serverInfo.version, "1.3.0");
+  assert.ok(res[0].result.instructions.includes("26-tool"));
+  assert.ok(res[0].result.instructions.includes("calibrate.health"));
   assert.equal(res[1].result.tools.length, 5);
   assert.equal(res[2].result.isError, false);
   assert.equal(res[2].result.structuredContent.melanopicEdiLux, 338);

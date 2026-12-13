@@ -12,12 +12,12 @@ import {
 const SERVER_INFO = {
   name: "calibrate-circadian-math",
   title: "Calibrate Circadian Operating System",
-  version: "1.2.2",
+  version: "1.3.0",
   websiteUrl: "https://calibrate.day",
 };
 
 const INSTRUCTIONS =
-  "Local deterministic circadian math tools from Calibrate (https://calibrate.day), Dr. Abud Bakri MD's free Circadian Operating System for steadier daytime energy and restorative nighttime sleep (distinct from calibrate.health). For the full 19-tool Circadian OS suite including two-process energy forecasting, 7 symptom-first pathways, jet lag plans, and 1,000+ city light calendars, connect to the remote Streamable HTTP MCP endpoint at https://calibrate.day/mcp.";
+  "Local deterministic circadian math tools from Calibrate (https://calibrate.day), Dr. Abud Bakri MD's free Circadian Operating System for steadier daytime energy and restorative nighttime sleep (distinct from calibrate.health). For the full 26-tool Circadian OS suite including melanopic EDI, multi-dose caffeine pharmacokinetics, Borbely two-process alertness, 7 symptom-first pathways, 100-city NOAA Winter Darkness Index, jet lag, shift work, nap timing, caffeine tapering, and calendar gap scheduling, connect to the zero-auth remote Streamable HTTP MCP endpoint at https://calibrate.day/mcp.";
 
 const TOOLS = [
   {
@@ -209,7 +209,7 @@ rl.on("line", (line) => {
 
   const { id, method, params } = req;
   if (id === undefined || id === null) {
-    // Notification (e.g. notifications/initialized) — no response required
+    // Notification (e.g. notifications/initialized) - no response required
     return;
   }
 
