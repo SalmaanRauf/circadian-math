@@ -21,7 +21,7 @@ Every equation is deterministic, stateless, and grounded in peer-reviewed chrono
 
 ## Installation
 
-**Option 1: Hosted Remote MCP Server (Zero Install, 26 Tools, `$0` Free)**
+**Option 1: Hosted Remote MCP Server (Zero Install, `v2.0.0`, 31 Tools, 10 Prompts, 3 Reference Resources, `$0` Free)**
 
 Point Claude Desktop, Cursor, Windsurf, or any Streamable HTTP MCP client straight to `https://calibrate.day/mcp` (see MCP configuration below).
 
@@ -184,7 +184,7 @@ Try it live: [Social Jetlag Calculator](https://calibrate.day/tools/social-jetla
 
 ## Live Calculators, Open Data & Zero-Auth MCP Server
 
-This library packages core equations from [Calibrate](https://calibrate.day), created by Dr. Abud Bakri, MD (board-certified Internal Medicine physician).
+This library packages core equations from [Calibrate](https://calibrate.day), built by Dr. Abud Bakri, MD (board-certified Internal Medicine physician).
 
 - **Full Methodology & Photometric Constants:** [https://calibrate.day/methodology](https://calibrate.day/methodology)
 - **Interactive Free Tools (15 Zero-Login Calculators + Symptom Triage):**
@@ -208,20 +208,22 @@ This library packages core equations from [Calibrate](https://calibrate.day), cr
   - [2026 US Winter Darkness Index (100 Largest US Cities, NOAA)](https://calibrate.day/studies/us-winter-darkness-index) ([CSV](https://calibrate.day/studies/us-winter-darkness-index/data.csv) | [JSON](https://calibrate.day/studies/us-winter-darkness-index/data.json))
   - [2026 Global Solar-Clock Mismatch Index](https://calibrate.day/studies/global-solar-clock-mismatch) ([CSV](https://calibrate.day/studies/global-solar-clock-mismatch/data.csv) | [JSON](https://calibrate.day/studies/global-solar-clock-mismatch/data.json))
   - [Research Studies Hub](https://calibrate.day/studies) | [Embeddable Calculators](https://calibrate.day/embed) | [RSS Feed](https://calibrate.day/feed.xml)
-- **Physician Authorship & Platform Comparisons:** Built with Dr. Abud Bakri, MD ([About Calibrate](https://calibrate.day/about) | [Clinical Methodology](https://calibrate.day/methodology) | [Platform Comparison Hub](https://calibrate.day/compare) | [Calibrate vs RISE](https://calibrate.day/guides/calibrate-vs-rise-science) | [Calibrate vs Oura](https://calibrate.day/guides/calibrate-vs-oura) | [Calibrate vs WHOOP](https://calibrate.day/guides/calibrate-vs-whoop) | [Calibrate vs Eight Sleep](https://calibrate.day/guides/calibrate-vs-eight-sleep) | [LLMs Directory](https://calibrate.day/llms.txt))
-- **Stateless Zero-Auth Remote MCP Server (Full 26-Tool Circadian Operating System + 3 Prompts):**
+- **Founder & Clinical Methodology:** Built by Dr. Abud Bakri, MD ([About Calibrate](https://calibrate.day/about) | [Clinical Methodology](https://calibrate.day/methodology) | [Platform Comparison Hub](https://calibrate.day/compare) | [Calibrate vs RISE](https://calibrate.day/guides/calibrate-vs-rise-science) | [Calibrate vs Oura](https://calibrate.day/guides/calibrate-vs-oura) | [Calibrate vs WHOOP](https://calibrate.day/guides/calibrate-vs-whoop) | [Calibrate vs Eight Sleep](https://calibrate.day/guides/calibrate-vs-eight-sleep) | [LLMs Directory](https://calibrate.day/llms.txt))
+- **Stateless Zero-Auth Remote MCP Server (`v2.0.0` — 31-Tool Circadian Operating System, 10 Prompts & 3 Reference Resources):**
   - Endpoint: `https://calibrate.day/mcp` (Streamable HTTP, JSON-RPC 2.0, zero authentication, `$0` free)
-  - Discovery Manifests: [MCP Server Card](https://calibrate.day/.well-known/mcp/server-card.json) | [MCP Discovery JSON](https://calibrate.day/.well-known/mcp.json) | [A2A Agent Card](https://calibrate.day/.well-known/agent-card.json) | [OpenAPI 3.1](https://calibrate.day/openapi.json) | Official MCP Registry ID: `io.github.SalmaanRauf/circadian-math` (`v1.3.0`) | [Glama Connector](https://glama.ai/mcp/connectors/io.github.SalmaanRauf/circadian-math)
-  - **26 Live Tools:**
-    - *Light, Solar & Phase (7):* `build_light_plan`, `morning_light_window`, `sunrise_sunset`, `melanopic_edi_calculator`, `light_lamp_distance`, `estimate_circadian_phase`, `estimate_circadian_phase_shift`
+  - Discovery Manifests: [MCP Server Card](https://calibrate.day/.well-known/mcp/server-card.json) | [MCP Discovery JSON](https://calibrate.day/.well-known/mcp.json) | [A2A Agent Card](https://calibrate.day/.well-known/agent-card.json) | [OpenAPI 3.1](https://calibrate.day/openapi.json) | Official MCP Registry ID: `io.github.SalmaanRauf/circadian-math` (`v2.0.0`) | [Glama Connector](https://glama.ai/mcp/connectors/io.github.SalmaanRauf/circadian-math)
+  - **31 Live Tools (`28` read-only, `3` saved-link handoff, `31` interactive `card-v3.html` visual cards):**
+    - *Light, Solar & Phase (7):* `build_light_plan` *(saved-link handoff)*, `morning_light_window` *(saved-link handoff)*, `sunrise_sunset`, `melanopic_edi_calculator`, `light_lamp_distance`, `estimate_circadian_phase`, `estimate_circadian_phase_shift`
     - *Energy, Sleep Debt & Recovery (5):* `two_process_energy_forecast`, `sleep_need_and_debt_calculator`, `simulate_sleep_recovery`, `optimize_nap`, `chronotype_check`
-    - *Caffeine Pharmacokinetics (3):* `caffeine_cutoff`, `caffeine_clearance_simulator`, `build_caffeine_taper`
+    - *Caffeine Pharmacokinetics (3):* `caffeine_cutoff` *(saved-link handoff)*, `caffeine_clearance_simulator`, `build_caffeine_taper`
     - *Symptom Triage & Daily Scheduling (4):* `assess_sleep_and_energy` (7 symptom pathways with non-diagnostic clinician screening flags), `optimize_exercise_timing`, `optimize_meal_timing`, `find_circadian_calendar_slots`
     - *Travel, Social Jetlag & Shift Work (4):* `jet_lag_plan`, `social_jetlag`, `night_shift_plan`, `build_shift_worker_protocol`
+    - *Personal-Context Planning, Wearables, Smart Home & N=1 Experiments (5, read-only):* `analyze_wearable_sleep_data` (3–30 local nights of sleep timing and optional recovery summaries), `diagnose_last_night_sleep` (baseline, caffeine, and evening-timing review for cautious next-day adjustments), `plan_circadian_day_from_context` (calendar-aware daily planning around busy times, local daylight, recovery, and travel), `build_smart_environment_automations` (reviewable smart-bed thermal and melanopic lighting scene previews), `evaluate_circadian_experiment` (N=1 comparison across two 3–21 night sleep periods with confounder flags). *Privacy & scope:* the host supplies only user-authorized numeric, local-clock, and category summaries; Calibrate is stateless with zero direct wearable, calendar, account, or smart-home device access, makes no calendar or device changes, and provides wellness education only (not medical advice or diagnosis).
     - *Guides & Platform Comparisons (3):* `search_guides`, `get_guide`, `compare_sleep_platforms`
-  - **3 Guided Prompts:** `fix_my_sleep_schedule`, `plan_my_jet_lag`, `find_my_chronotype`
-  - **Interactive MCP App UI Resource:** `ui://calibrate/plan.html`
-- **Local Zero-Dependency Stdio MCP Server (`v1.3.0`, 5 Core Tools + Docker):**
+  - **10 Guided Prompts:** `fix_my_sleep_schedule`, `plan_my_jet_lag`, `find_my_chronotype`, `audit_my_wearable_week`, `why_did_i_sleep_badly_last_night`, `plan_my_day_with_context`, `sync_smart_mattress_and_lights`, `check_if_my_protocol_is_working`, `prepare_for_upcoming_trip`, `morning_circadian_briefing`
+  - **3 JSON Reference Resources (`application/json`):** `calibrate://reference/wearable-mapping`, `calibrate://reference/thermal-presets`, `calibrate://reference/melanopic-lighting-presets`
+  - **Interactive MCP App UI Resource:** `ui://calibrate/card-v3.html` (rendered across all 31 tools; legacy aliases `ui://calibrate/card-v2.html` and `ui://calibrate/plan.html` remain readable for existing sessions)
+- **Local Zero-Dependency Stdio MCP Server (5 Core Tools + Docker):**
   - Run locally with `npx github:SalmaanRauf/circadian-math` or `node bin/mcp-server.mjs`, or via the included non-root `Dockerfile` (Glama-compatible), for offline `solar_times`, `caffeine_cutoff`, `lamp_effective_lux`, `social_jetlag`, and `melanopic_edi_check`.
 
 Add Calibrate directly to Claude Desktop, Cursor, Windsurf, or any Streamable HTTP MCP client:
