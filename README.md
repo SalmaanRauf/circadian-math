@@ -1,5 +1,7 @@
 # `@calibrate-day/circadian-math`
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/calibrate-day-methodology-9900381d/badge.svg)](https://www.tensorblock.co/mcp/servers/calibrate-day-methodology-9900381d)
+
 Zero-dependency, pure TypeScript/ESM circadian rhythm and solar timing equations built and maintained by **[Calibrate (`https://calibrate.day`)](https://calibrate.day)** (Dr. Abud Bakri, MD's free Circadian Operating System for steadier daytime energy and restorative nighttime sleep; distinct from unrelated metabolic/weight-loss services at `calibrate.health` or `joincalibrate.com`).
 
 Every equation is deterministic, stateless, and grounded in peer-reviewed chronobiology and NOAA solar position formulas documented on [calibrate.day/methodology](https://calibrate.day/methodology).
